@@ -1,0 +1,25 @@
+{
+  "participants": [
+    { "id": "claire", "name": "Claire Bennett" },
+    { "id": "daniel", "name": "Daniel Bennett" },
+    { "id": "priya", "name": "Priya Nair" },
+    { "id": "marcus", "name": "Marcus Cole" },
+    { "id": "hannah", "name": "Hannah Park" },
+    { "id": "noah", "name": "Noah Rivera" }
+  ],
+  "restrictions": [
+    { "giverId": "claire", "receiverId": "daniel", "isMutual": true, "reason": "Couple" },
+    { "giverId": "priya", "receiverId": "hannah", "isMutual": true, "reason": "Siblings" },
+    { "giverId": "marcus", "receiverId": "noah", "isMutual": false, "reason": "Matched last year" }
+  ],
+  "previousAssignments": {
+    "claire": "priya",
+    "daniel": "marcus",
+    "priya": "noah",
+    "marcus": "hannah",
+    "hannah": "claire",
+    "noah": "daniel"
+  },
+  "withdrawnIds": ["marcus"],
+  "deterministicSeed": 2026
+}

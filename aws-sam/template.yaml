@@ -1,0 +1,52 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Secret Santa, Sorted — Local AWS SAM template for the constraint-based
+  Secret Santa assignment and minimal-change late-dropout redraw engine.
+  Designed to run locally with AWS SAM CLI (sam local invoke / sam local start-api).
+  No AWS cloud account or deployment is required for local testing.
+
+Globals:
+  Function:
+    Timeout: 10
+    MemorySize: 256
+    Runtime: nodejs20.x
+    Architectures:
+      - x86_64
+
+Resources:
+  SecretSantaMatcherFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: index.handler
+      Description: Constraint-based Secret Santa draw & safe late-dropout redraw solver
+      Events:
+        MatchApi:
+          Type: Api
+          Properties:
+            Path: /match
+            Method: post
+        MatchOptionsApi:
+          Type: Api
+          Properties:
+            Path: /match
+            Method: options
+        RedrawApi:
+          Type: Api
+          Properties:
+            Path: /redraw
+            Method: post
+        RedrawOptionsApi:
+          Type: Api
+          Properties:
+            Path: /redraw
+            Method: options
+
+Outputs:
+  LocalMatchEndpoint:
+    Description: Local endpoint when running `sam local start-api`
+    Value: http://127.0.0.1:3001/match
+  LocalRedrawEndpoint:
+    Description: Local endpoint when running `sam local start-api`
+    Value: http://127.0.0.1:3001/redraw

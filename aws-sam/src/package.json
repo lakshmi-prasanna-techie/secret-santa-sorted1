@@ -1,0 +1,7 @@
+{
+  "name": "secret-santa-matcher-lambda",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency AWS Lambda handler for Secret Santa, Sorted matching logic."
+}

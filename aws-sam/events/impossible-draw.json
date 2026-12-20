@@ -1,0 +1,11 @@
+{
+  "participants": [
+    { "id": "a", "name": "Alex" },
+    { "id": "b", "name": "Bella" },
+    { "id": "c", "name": "Chris" }
+  ],
+  "restrictions": [
+    { "giverId": "a", "receiverId": "b", "isMutual": false, "reason": "Private exclusion" },
+    { "giverId": "b", "receiverId": "a", "isMutual": false, "reason": "Private exclusion" }
+  ]
+}

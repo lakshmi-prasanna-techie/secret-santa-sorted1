@@ -1,0 +1,6 @@
+{
+  "name": "Secret Santa, Sorted",
+  "description": "A local-first Secret Santa gift exchange coordinator with constraint-based matching, private wishlists, private assignment reveals, and safe late-dropout redraws.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
